@@ -1,0 +1,282 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6" pages="3">
+  <diagram name="Escenario 1" id="TZZRQ3Pmytuxoe571cjx">
+    <mxGraphModel dx="1090" dy="695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P0" vertex="1">
+          <mxGeometry height="610" width="150" x="120" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P1" vertex="1">
+          <mxGeometry height="610" width="150" x="440" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-3" edge="1" parent="1" source="_Tgj8RkKm9lwoA1By94z-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;entryX=-0.068;entryY=0.142;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.983;exitY=0.147;exitDx=0;exitDy=0;exitPerimeter=0;" target="_Tgj8RkKm9lwoA1By94z-9" value="Levantar bandera quiere[0] = true&#xa;y verificar que quiere[1] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-4" edge="1" parent="1" source="_Tgj8RkKm9lwoA1By94z-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;exitX=-0.026;exitY=0.917;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.01;entryY=0.889;entryDx=0;entryDy=0;entryPerimeter=0;" target="_Tgj8RkKm9lwoA1By94z-10" value="Proceso P1 tiene quiere[1] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-5" edge="1" parent="1" source="_Tgj8RkKm9lwoA1By94z-11" style="endArrow=block;rounded=1;entryX=0.022;entryY=0.835;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.023;exitY=0.163;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;curved=0;" target="_Tgj8RkKm9lwoA1By94z-11" value="Entrando a región crítica...">
+          <mxGeometry relative="1" x="0.0649" y="-19" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="190" y="350" />
+              <mxPoint x="140" y="350" />
+              <mxPoint x="140" y="400" />
+            </Array>
+            <mxPoint x="133.76" y="348.24" as="sourcePoint" />
+            <mxPoint x="132.82000000000005" y="395.77" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-6" edge="1" parent="1" source="_Tgj8RkKm9lwoA1By94z-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="_Tgj8RkKm9lwoA1By94z-2" value="Saliendo: turno = 1&#xa;quiere[0] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-7" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="contador = 0&#xa;turno = 0&#xa;quiere[0] = false&#xa;quiere[1] = false" vertex="1">
+          <mxGeometry height="100" width="150" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-8" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Sale de la RC y&#xa;cede el turno" vertex="1">
+          <mxGeometry height="60" width="150" x="220" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="70" width="20" x="510" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="70" width="20" x="190" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="_Tgj8RkKm9lwoA1By94z-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="70" width="20" x="190" y="340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p37Rvox7kIk_sf4VaToD" name="Escenario 2">
+    <mxGraphModel dx="991" dy="632" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P0" vertex="1">
+          <mxGeometry height="800" width="150" x="120" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-13" parent="oBRRCcnzk_YD1BLXZnHr-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-15" parent="oBRRCcnzk_YD1BLXZnHr-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-16" parent="oBRRCcnzk_YD1BLXZnHr-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-18" parent="oBRRCcnzk_YD1BLXZnHr-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P1" vertex="1">
+          <mxGeometry height="840" width="150" x="443" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-14" parent="oBRRCcnzk_YD1BLXZnHr-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-17" parent="oBRRCcnzk_YD1BLXZnHr-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-19" parent="oBRRCcnzk_YD1BLXZnHr-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-20" parent="oBRRCcnzk_YD1BLXZnHr-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="70" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-21" parent="oBRRCcnzk_YD1BLXZnHr-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-3" edge="1" parent="1" source="oBRRCcnzk_YD1BLXZnHr-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="oBRRCcnzk_YD1BLXZnHr-1" value="Levantar bandera quiere[1] = true&#xa;y verificar estado de quiere[0]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="368" y="249" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-4" edge="1" parent="1" source="oBRRCcnzk_YD1BLXZnHr-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="oBRRCcnzk_YD1BLXZnHr-2" value="Proceso P0 tiene quiere[0] = true">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="303" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-5" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;" value="Verifica turno != 1.&#xa;Baja bandera: quiere[1] = false.&#xa;Entra en Espera Activa...">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="341" />
+              <mxPoint x="569" y="371" />
+            </Array>
+            <mxPoint x="516.9615384615386" y="341" as="sourcePoint" />
+            <mxPoint x="516.9615384615386" y="371" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-6" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;" value="Saliendo de región crítica...">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="246" y="385" />
+              <mxPoint x="246" y="415" />
+            </Array>
+            <mxPoint x="193.96153846153834" y="385" as="sourcePoint" />
+            <mxPoint x="193.96153846153834" y="415.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-7" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="Actualiza variables:&#xa;turno = 1, quiere[0] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="511" />
+            </Array>
+            <mxPoint x="193.96153846153834" y="511" as="sourcePoint" />
+            <mxPoint x="517.5" y="511" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-8" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;" value="Detecta cambio: turno == 1.&#xa;Levanta bandera: quiere[1] = true.">
+          <mxGeometry relative="1" x="-0.179" y="61" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="569" y="587" />
+              <mxPoint x="569" y="617" />
+            </Array>
+            <mxPoint x="516.9615384615386" y="587" as="sourcePoint" />
+            <mxPoint x="516.9615384615386" y="617" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-9" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" value="Verifica nuevamente quiere[0]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="368" y="671" />
+            </Array>
+            <mxPoint x="517.5" y="671" as="sourcePoint" />
+            <mxPoint x="193.96153846153834" y="671" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-10" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" value="Proceso P0 tiene quiere[0] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="725" />
+            </Array>
+            <mxPoint x="193.96153846153834" y="725.0000000000002" as="sourcePoint" />
+            <mxPoint x="517.5" y="725.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-11" edge="1" parent="1" style="curved=1;endArrow=block;rounded=0;" value="Entrando a región crítica...">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="779" />
+              <mxPoint x="569" y="809" />
+            </Array>
+            <mxPoint x="516.9615384615386" y="779" as="sourcePoint" />
+            <mxPoint x="516.9615384615386" y="809" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oBRRCcnzk_YD1BLXZnHr-12" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="P0 ya está en RC&#xa;turno = 0&#xa;quiere[0] = true&#xa;quiere[1] = false" vertex="1">
+          <mxGeometry height="98" width="150" x="20" y="135" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="_SqV-sbB1681Io6mgSZg" name="Escenario 3">
+    <mxGraphModel dx="641" dy="409" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pwI7o8SrYq2500ae18Fy-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P0" vertex="1">
+          <mxGeometry height="1045" width="150" x="161" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="P1" vertex="1">
+          <mxGeometry height="1045" width="150" x="539" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-3" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="par" vertex="1">
+          <mxGeometry height="199" width="400" x="225" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-4" parent="pwI7o8SrYq2500ae18Fy-3" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[Ejecución simultánea]" vertex="1">
+          <mxGeometry height="20" width="370" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-5" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-2" value="Levantar bandera quiere[0] = true&#xa;y verificar quiere[1]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434" y="296" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-6" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-1" value="Levantar bandera quiere[1] = true&#xa;y verificar quiere[0]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="437" y="372" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-7" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-1" value="Proceso P1 tiene quiere[1] = true">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="437" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-8" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-2" value="Proceso P0 tiene quiere[0] = true">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-9" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-1" style="curved=1;endArrow=block;rounded=0;" target="pwI7o8SrYq2500ae18Fy-1" value="Verifica turno == 0.&#xa;Es su turno. Mantiene&#xa;quiere[0] = true.">
+          <mxGeometry relative="1" x="-0.1967" y="53" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="287" y="588" />
+              <mxPoint x="287" y="618" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-11" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-2" value="P0 vuelve a verificar quiere[1]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434" y="822" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-12" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="pwI7o8SrYq2500ae18Fy-1" value="Proceso P1 AHORA tiene quiere[1] = false">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="437" y="876" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-13" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-1" style="curved=1;endArrow=block;rounded=0;" target="pwI7o8SrYq2500ae18Fy-1" value="Entrando a región crítica...">
+          <mxGeometry relative="1" x="-0.0757" y="53" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="287" y="930" />
+              <mxPoint x="287" y="960" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-14" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Ambos intentan entrar&#xa;turno = 0&#xa;quiere[0] = false&#xa;quiere[1] = false" vertex="1">
+          <mxGeometry height="98" width="191" x="20" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="pwI7o8SrYq2500ae18Fy-10" edge="1" parent="1" source="pwI7o8SrYq2500ae18Fy-2" style="curved=1;endArrow=block;rounded=0;" target="pwI7o8SrYq2500ae18Fy-2" value="Verifica turno != 1.&#xa;NO es su turno. Baja bandera:&#xa;quiere[1] = false.&#xa;Entra en Espera Activa...">
+          <mxGeometry relative="1" x="-0.1967" y="85" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="665" y="738" />
+              <mxPoint x="665" y="768" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
